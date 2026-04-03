@@ -1,5 +1,6 @@
 export interface Anime {
   id: number
+  anime_id?: number
   title: string
   titleJapanese: string
   image: string
